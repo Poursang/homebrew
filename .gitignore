@@ -2,6 +2,7 @@
 !/.gitignore
 !/Library/
 !/README.md
+!/CLAUDE.md
 !/bin
 /bin/*
 !/bin/brew
